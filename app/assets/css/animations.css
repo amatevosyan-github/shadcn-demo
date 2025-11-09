@@ -1,0 +1,185 @@
+/* Animation Custom Properties */
+:root {
+  --animation-duration-fast: 0.2s;
+  --animation-duration-normal: 0.3s;
+  --animation-duration-slow: 0.4s;
+  --animation-timing-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --animation-timing-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --animation-timing-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Note Card Animations */
+.note-card-enter-active {
+  transition: all var(--animation-duration-slow) var(--animation-timing-ease-out);
+}
+
+.note-card-leave-active {
+  transition: all var(--animation-duration-normal) var(--animation-timing-ease-in);
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.note-card-enter-from {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.note-card-leave-to {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.note-card-move {
+  transition: transform var(--animation-duration-slow) var(--animation-timing-ease-out);
+}
+
+/* Todo Item Animations */
+.todo-item-enter-active {
+  transition: all 0.35s var(--animation-timing-ease-out);
+}
+
+.todo-item-leave-active {
+  transition: all 0.25s var(--animation-timing-ease-in);
+  position: absolute;
+  width: 100%;
+  max-width: 100%;
+}
+
+.todo-item-enter-from {
+  opacity: 0;
+  transform: translateY(16px) scale(0.96);
+}
+
+.todo-item-leave-to {
+  opacity: 0;
+  transform: translateX(-16px) scale(0.96);
+}
+
+.todo-item-move {
+  transition: transform 0.35s var(--animation-timing-ease-out);
+}
+
+/* Todo Preview Animations (for note cards) */
+.todo-preview-enter-active {
+  transition: all var(--animation-duration-normal) var(--animation-timing-ease-out);
+  transition-delay: 0.05s;
+}
+
+.todo-preview-leave-active {
+  transition: all var(--animation-duration-fast) var(--animation-timing-ease-in);
+}
+
+.todo-preview-enter-from {
+  opacity: 0;
+  transform: translateX(-8px);
+}
+
+.todo-preview-leave-to {
+  opacity: 0;
+  transform: translateX(8px);
+}
+
+.todo-preview-move {
+  transition: transform var(--animation-duration-normal) var(--animation-timing-ease-out);
+}
+
+/* Progress Fade Animation */
+.progress-fade-enter-active {
+  transition: all 0.35s var(--animation-timing-ease-out);
+}
+
+.progress-fade-leave-active {
+  transition: all 0.25s var(--animation-timing-ease-in);
+}
+
+.progress-fade-enter-from {
+  opacity: 0;
+  transform: translateY(-12px) scale(0.98);
+}
+
+.progress-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-8px) scale(0.98);
+}
+
+/* Count Change Animation */
+.count-change-enter-active,
+.count-change-leave-active {
+  transition: all var(--animation-duration-fast) var(--animation-timing-smooth);
+}
+
+.count-change-enter-from {
+  opacity: 0;
+  transform: translateY(-4px);
+}
+
+.count-change-leave-to {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+/* Fade Slide Animation (Empty States) */
+.fade-slide-enter-active {
+  transition: all var(--animation-duration-slow) var(--animation-timing-ease-out);
+}
+
+.fade-slide-leave-active {
+  transition: all var(--animation-duration-normal) var(--animation-timing-ease-in);
+}
+
+.fade-slide-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.fade-slide-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+/* Empty Fade Animation */
+.empty-fade-enter-active {
+  transition: all 0.35s var(--animation-timing-ease-out);
+}
+
+.empty-fade-leave-active {
+  transition: all 0.25s var(--animation-timing-ease-in);
+}
+
+.empty-fade-enter-from {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.empty-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+/* Badge Animations */
+.badge-enter-active {
+  transition: all var(--animation-duration-fast) var(--animation-timing-ease-out);
+}
+
+.badge-leave-active {
+  transition: all var(--animation-duration-fast) var(--animation-timing-ease-in);
+}
+
+.badge-enter-from {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.badge-leave-to {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+/* Filter Badge Remove Button Animation */
+[role="button"]:hover {
+  transition: color 0.15s ease;
+}
+
+/* Note: Dialog animations are handled by shadcn-ui AlertDialog component internally */
+

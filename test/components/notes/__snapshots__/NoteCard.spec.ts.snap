@@ -1,0 +1,62 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NoteCard > snapshots > matches snapshot with empty todos 1`] = `
+"<div class="bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm hover:shadow-lg transition-shadow cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2" role="button" tabindex="0">
+  <div class="@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] pb-4">
+    <div class="flex items-start justify-between gap-4">
+      <div class="font-semibold text-xl line-clamp-2 flex-1">Empty Note</div>
+      <div class="flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity"><button data-slot="button" type="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 size-9 h-8 w-8">
+          <!---->
+        </button><button data-slot="button" type="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-accent dark:hover:bg-accent/50 size-9 h-8 w-8 text-destructive hover:text-destructive">
+          <!---->
+        </button></div>
+    </div>
+    <p class="text-xs text-muted-foreground mt-2">08.11.2025, 12:00</p>
+  </div>
+  <div class="px-6">
+    <p class="text-sm text-muted-foreground italic cursor-pointer"> Нет задач </p><!-- Progress Bar -->
+    <!--v-if-->
+  </div>
+</div>"
+`;
+
+exports[`NoteCard > snapshots > matches snapshot with todos 1`] = `
+"<div class="bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm hover:shadow-lg transition-shadow cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2" role="button" tabindex="0">
+  <div class="@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] pb-4">
+    <div class="flex items-start justify-between gap-4">
+      <div class="font-semibold text-xl line-clamp-2 flex-1">Snapshot Note</div>
+      <div class="flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity"><button data-slot="button" type="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 size-9 h-8 w-8">
+          <!---->
+        </button><button data-slot="button" type="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-accent dark:hover:bg-accent/50 size-9 h-8 w-8 text-destructive hover:text-destructive">
+          <!---->
+        </button></div>
+    </div>
+    <p class="text-xs text-muted-foreground mt-2">08.11.2025, 12:00</p>
+  </div>
+  <div class="px-6">
+    <div class="space-y-2">
+      <transition-group-stub name="todo-preview" tag="div" appear="true" persisted="false" css="true" class="space-y-2">
+        <div role="checkbox" tabindex="0" aria-checked="false" class="flex items-center gap-2 text-sm cursor-pointer hover:bg-accent/50 rounded px-2 py-1 -mx-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60"><button data-slot="checkbox" data-readonly="true" tabindex="-1" aria-hidden="true" class="overflow-hidden peer border-input data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground data-[state=checked]:border-primary focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive size-4 shrink-0 rounded-[4px] border shadow-xs transition-shadow outline-none disabled:cursor-not-allowed disabled:opacity-50 pointer-events-none select-none focus-visible:ring-0 focus-visible:border-transparent flex-shrink-0" role="checkbox" type="button" aria-checked="false" aria-required="false" data-state="unchecked">
+            <transition-stub name="fade-slide" appear="false" persisted="false" css="true">
+              <!---->
+            </transition-stub>
+            <!--v-if-->
+          </button><span class="line-clamp-1">Task 1</span></div>
+        <div role="checkbox" tabindex="0" aria-checked="true" data-completed="true" class="flex items-center gap-2 text-sm cursor-pointer hover:bg-accent/50 rounded px-2 py-1 -mx-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60"><button data-slot="checkbox" data-readonly="true" tabindex="-1" aria-hidden="true" class="overflow-hidden peer border-input data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground data-[state=checked]:border-primary focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive size-4 shrink-0 rounded-[4px] border shadow-xs transition-shadow outline-none disabled:cursor-not-allowed disabled:opacity-50 pointer-events-none select-none focus-visible:ring-0 focus-visible:border-transparent flex-shrink-0" role="checkbox" type="button" aria-checked="true" aria-required="false" data-state="checked">
+            <transition-stub name="fade-slide" appear="false" persisted="false" css="true"><span data-state="checked" style="pointer-events: none;" data-slot="checkbox-indicator" class="grid place-content-center text-current transition-none"><!----></span></transition-stub>
+            <!--v-if-->
+          </button><span class="line-clamp-1 line-through text-muted-foreground">Task 2</span></div>
+      </transition-group-stub>
+      <!--v-if-->
+    </div><!-- Progress Bar -->
+    <div class="mt-4 pt-4 border-t cursor-pointer">
+      <div class="space-y-2">
+        <div class="flex items-center justify-between text-xs"><span class="text-muted-foreground">Прогресс</span><span class="font-medium">1 / 2</span></div>
+        <div class="w-full h-2 bg-secondary rounded-full overflow-hidden">
+          <div class="h-full bg-primary transition-all duration-300" style="width: 50%;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>"
+`;
